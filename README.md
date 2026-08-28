@@ -26,3 +26,5 @@ Assuming complete availability of material, technological, and logistical resour
 cross.Reference: ref://core/systems/disaster-simulation/2026-08-28-b#execution
 # Global-Disaster-Event-Report-Sequel-Matrix-August-28-2026-
 Primary Incident: Arabian Peninsula Seismic Fracture Cluster (Yemen / Gulf of Aden)
+
+https://share.gemini.google/V5BGkLWl416Q
